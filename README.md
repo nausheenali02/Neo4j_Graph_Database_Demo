@@ -141,7 +141,7 @@ Neo4j_Graph_Database_Demo/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/nausheenali02/Neo4j_Graph_Database_Demo.git
 cd Neo4j_Graph_Database_Demo
 ```
 
