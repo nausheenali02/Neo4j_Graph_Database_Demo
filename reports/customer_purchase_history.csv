@@ -1,0 +1,3 @@
+Customer,OrderID,OrderDate,Product,Quantity,OrderStatus
+Aditi Sharma,ORD009,2026-09-24,Headphones,2,Shipped
+Aditi Sharma,ORD009,2026-09-24,Blender,3,Shipped
